@@ -509,7 +509,7 @@ function Index() {
               {step < 2 ? (
                 <button type="button" onClick={() => setStep((s) => s + 1)} className="px-7 py-3 rounded-lg font-bold text-primary-foreground shadow-gold" style={{ background: "var(--gradient-gold)" }}>التالي ←</button>
               ) : (
-                <a href={`https://wa.me/8618000872025?text=${encodeURIComponent(`السلام عليكم، أنا ${form.name} (${form.phone}). أرغب في: ${form.service}.\nالتفاصيل: ${form.details}`)}`} target="_blank" rel="noreferrer" className="px-7 py-3 rounded-lg font-bold text-primary-foreground shadow-gold" style={{ background: "var(--gradient-gold)" }}>إرسال عبر واتساب</a>
+                <a href={`https://wa.me/8613600495904?text=${encodeURIComponent(`السلام عليكم، أنا ${form.name} (${form.phone}). أرغب في: ${form.service}.\nالتفاصيل: ${form.details}`)}`} target="_blank" rel="noreferrer" className="px-7 py-3 rounded-lg font-bold text-primary-foreground shadow-gold" style={{ background: "var(--gradient-gold)" }}>إرسال عبر واتساب</a>
               )}
             </div>
           </div>
